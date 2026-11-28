@@ -474,7 +474,7 @@ async function reproducirConWorker(tipo,registro){
     try{
         const url=await obtenerEnlaceDirecto(tipo,registro);
         if(window.__sharkRecordWorker)window.__sharkRecordWorker(tipo,registro,url);
-        abrirMPV(url);
+        abrirVLC(url);
     }catch(error){console.error('Error de reproducción:',error);alert(error.message||'No se pudo iniciar la reproducción.');}
     finally{
         reproduccionEnCurso=false;
@@ -553,21 +553,21 @@ function qualityOf(s){
     return s.quality_manual||s.quality||'';
 }
 
-/* ABRIR DIRECTAMENTE EN MPV-ANDROID */
-function abrirMPV(url){
+/* ABRIR DIRECTAMENTE EN VLC-ANDROID */
+function abrirVLC(url){
  if(!url){alert('No hay enlace directo disponible.');return}
  try{
   const u=new URL(url);
   if(u.protocol!=='https:'&&u.protocol!=='http:')throw new Error('Enlace no válido');
   const fallback=encodeURIComponent(u.href);
-  const intent='intent://'+u.host+u.pathname+u.search+'#Intent;scheme='+u.protocol.slice(0,-1)+';package=is.xyz.mpv;type=video/any;S.browser_fallback_url='+fallback+';end';
+  const intent='intent://'+u.host+u.pathname+u.search+'#Intent;scheme='+u.protocol.slice(0,-1)+';package=org.videolan.vlc;type=video/*;S.browser_fallback_url='+fallback+';end';
   if(/Android/i.test(navigator.userAgent)){
-   // Enviar la URL HTTP(S) final directamente a mpv-android, sin pestaña intermedia.
+   // Enviar la URL HTTP(S) final directamente a VLC, sin pestaña intermedia.
    window.location.href=intent;
   }else{
    window.open(u.href,'_blank','noopener');
   }
- }catch(e){console.error(e);alert('No se pudo enviar el enlace directo a mpv. Comprueba que mpv-android esté instalado.')}
+ }catch(e){console.error(e);alert('No se pudo enviar el enlace directo a VLC. Comprueba que VLC esté instalado.')}
 }
 
 
@@ -1188,7 +1188,7 @@ iniciar();
  function save(data){
   try{
    const list=read(),id=String(data.id||data.title||Date.now()),key=REPO+'|'+id;
-   const item={id:key,title:data.title||'Contenido',poster:data.poster||'',url:data.resumeUrl||'',sourceUrl:'',player:'MPV',repo:REPO,kind:data.kind||'episode',magnetId:data.magnetId||'',filePath:data.filePath||'',seriesId:data.seriesId||'',catalogId:data.catalogId||'',percent:0,updatedAt:Date.now()};
+   const item={id:key,title:data.title||'Contenido',poster:data.poster||'',url:data.resumeUrl||'',sourceUrl:'',player:'VLC',repo:REPO,kind:data.kind||'episode',magnetId:data.magnetId||'',filePath:data.filePath||'',seriesId:data.seriesId||'',catalogId:data.catalogId||'',percent:0,updatedAt:Date.now()};
    localStorage.setItem(KEY,JSON.stringify([item,...list.filter(x=>String(x.id)!==key)].slice(0,80)));
   }catch(e){console.warn('No se pudo guardar Seguir viendo:',e)}
  }
