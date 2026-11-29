@@ -1,5 +1,27 @@
 [
   {
+    "id": 5687,
+    "tmdb_id": 5687,
+    "title": "Los pitufos",
+    "poster": "https://image.tmdb.org/t/p/w780/hPm57UoXmsiFjxOOeQEOGTKcbXZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1szJqm8ksrwbPheLfEZn2ohTGbg.jpg",
+    "logo": "https://image.tmdb.org/t/p/w780/ekyNaAuQC1WitQr4N8l2ca8QTrd.png",
+    "overview": "Basada en unas historietas del belga Pierre Culliford (AKA Peyo) y ambientada en la Edad Media. En la aldea de los pitufos todas las casas son hongos o setas. Todos ellos se visten igual: pantalón blanco y gorro frigio blanco, a excepción del Gran Pitufo o Papá Pitufo, que usa un atuendo rojo. Él es el jefe de la aldea, debido a su avanzada edad y a sus conocimientos de magia.\n\nEl brujo Gargamel y su gato Azrael, intentan siempre y por todos los medios capturar a los pitufos con trampas. Los objetivos son dos: utilizarlos como ingrediente imprescindible para conseguir la transmutación de los metales y su transformación en oro, y preparar con ellos 'sopa de pitufos', un legendario plato exquisito de sabor incomparable. La serie se ramificó en varias películas; la última, que se estrenó en 2008, celebraba el 50º aniversario de los personajes.",
+    "first_air_date": "1981-09-12",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Sci-Fi & Fantasy",
+      "Kids",
+      "Comedia"
+    ],
+    "age_rating": "TP+",
+    "number_of_seasons": 9,
+    "quality": "",
+    "added_at": "2026-11-18T17:27:36+00:00",
+    "logo_selection_version": 3
+  },
+  {
     "id": 82728,
     "tmdb_id": 82728,
     "title": "Bluey",
