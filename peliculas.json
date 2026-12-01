@@ -1,5 +1,78 @@
 [
   {
+    "title": "Chip y Chop: Los guardianes rescatadores",
+    "tmdb_id": 420821,
+    "poster": "https://image.tmdb.org/t/p/w780/cVE6Mop3gCqIZfnQEkvGV2rG0IM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qK7Ssnrfvrt65F66A1thvehfQg2.jpg",
+    "logo": "https://image.tmdb.org/t/p/w780/vOHxHPwY62I4R2k5G6gZgC7eWSk.png",
+    "overview": "Treinta años después, las estrellas de las series de animación de Disney de los años 1990, Chip y Chop, viven en Los Ángeles entre dibujos animados y humanos. Chip lleva una vida rutinaria y hogareña como vendedor de seguros, mientras que Chop se ha hecho la cirugía 3D y se dedica a explotar la nostalgia de convención en convención, desesperado por revivir sus días de gloria. Cuando un antiguo compañero de reparto desaparece misteriosamente, Chip y Chop se ven obligados a recuperar la amistad perdida y a hacer de detectives una vez más como Guardianes Rescatadores para salvar a su amigo.",
+    "release_date": "2022-05-20",
+    "runtime": 98,
+    "genres": [
+      "Animación",
+      "Familia",
+      "Comedia",
+      "Aventura",
+      "Misterio"
+    ],
+    "age_rating": "12+",
+    "match_status": "encontrada",
+    "magnet_id": "884115425",
+    "file_path": "Chip y Chop Los guardianes rescatadores [4K Webrip][2160p][HDR10][AC3 5.1 Castellano-EAC3 5.1-Ingles+Subs][ES-EN]/Chip y Chop Los guardianes rescatadores 4Kwebrip2160.atomixhq.xyz.mkv",
+    "quality": "4K",
+    "added_at": "2026-12-01T07:49:12+00:00",
+    "source_name": "Chip y Chop Los guardianes rescatadores [4K Webrip][2160p][HDR10][AC3 5.1 Castellano-EAC3 5.1-Ingles+Subs][ES-EN]",
+    "logo_selection_version": 3
+  },
+  {
+    "title": "Mufasa: El rey león",
+    "tmdb_id": 762509,
+    "poster": "https://image.tmdb.org/t/p/w780/dmw74cWIEKaEgl5Dv3kUTcCob6D.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1w8kutrRucTd3wlYyu5QlUDMiG1.jpg",
+    "logo": "https://image.tmdb.org/t/p/w780/dA8P5sURCCNGNucmnrCRN6zSvij.png",
+    "overview": "Rafiki debe transmitir la leyenda de Mufasa a la joven cachorro de león Kiara, hija de Simba y Nala, y con Timón y Pumba prestando su estilo característico. Mufasa, un cachorro huérfano, perdido y solo, conoce a un simpático león llamado Taka, heredero de un linaje real. Este encuentro casual pone en marcha un viaje de un extraordinario grupo de inadaptados que buscan su destino.",
+    "release_date": "2024-12-18",
+    "runtime": 118,
+    "genres": [
+      "Aventura",
+      "Familia",
+      "Animación"
+    ],
+    "age_rating": "A+",
+    "match_status": "encontrada",
+    "magnet_id": "884115272",
+    "file_path": "Mufasa El rey leon (2024) [4k 2160p][Esp]/Mufasa El rey leon (2024) [4k 2160p][Esp](wolfmax4k.com).mkv",
+    "quality": "4K",
+    "added_at": "2026-12-01T07:48:42+00:00",
+    "source_name": "Mufasa El rey leon (2024) [4k 2160p][Esp]",
+    "logo_selection_version": 3
+  },
+  {
+    "title": "La casa de muñecas de Gabby: La película",
+    "tmdb_id": 1280282,
+    "poster": "https://image.tmdb.org/t/p/w780/ruAIbycacQIIXeTf4xh1r1NjvJa.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4nBxazVPqf88v4omVqGJSUoX0lE.jpg",
+    "logo": "https://image.tmdb.org/t/p/w780/v7QluIXHC5jj47XBD8WXCoX1ZXg.png",
+    "overview": "Gabby decide irse de viaje con su abuela Gigi rumbo a la maravillosa ciudad de Cat Francisco. Pero cuando la casa de muñecas de Gabby, su posesión más preciada, acaba en manos de Vera, una excéntrica dama obsesionada con los gatos, Gabby emprende una aventura por el mundo real para volver a reunir a sus mininos y salvar la casa de muñecas antes de que sea demasiado tarde.",
+    "release_date": "2025-09-13",
+    "runtime": 98,
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Fantasía"
+    ],
+    "age_rating": "A+",
+    "match_status": "encontrada",
+    "magnet_id": "884114615",
+    "file_path": "La casa de munecas de Gabby La pelicula (2025) [4k 2160p][Esp]/La casa de munecas de Gabby La pelicula (2025) [4k 2160p][Esp].mkv",
+    "quality": "4K",
+    "added_at": "2026-12-01T07:47:52+00:00",
+    "source_name": "La casa de munecas de Gabby La pelicula (2025) [4k 2160p][Esp]",
+    "logo_selection_version": 3
+  },
+  {
     "title": "Polar Express",
     "tmdb_id": 5255,
     "poster": "https://image.tmdb.org/t/p/w780/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
