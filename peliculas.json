@@ -1,5 +1,31 @@
 [
   {
+    "title": "Los tipos malos",
+    "tmdb_id": 629542,
+    "poster": "https://image.tmdb.org/t/p/w780/czxHSOXyKd6zEvIOvUTxAwqOjcK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/a8w3luV9uCjveB8v7grHfvXVOFJ.jpg",
+    "logo": "https://image.tmdb.org/t/p/w780/4DcFM0WmiSPJpzxlMgQc96Y9Vlu.png",
+    "overview": "Cinco villanos notorios: el Sr. Lobo, Sr. Serpiente, Sr. Piraña, Sr. Tiburón y Srta. Tarántula, que han pasado toda una vida juntos realizando grandes atracos.",
+    "release_date": "2022-03-17",
+    "runtime": 100,
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Animación",
+      "Comedia",
+      "Crimen",
+      "Familia"
+    ],
+    "age_rating": "A+",
+    "match_status": "encontrada",
+    "magnet_id": "886455146",
+    "file_path": "Los tipos malos 4Kremux2160.atomohd.one.mkv",
+    "quality": "4K",
+    "added_at": "2026-12-02T17:44:58+00:00",
+    "source_name": "Los tipos malos [4K UHDremux 2160p][HDR10][Castellano AC3 5.1-Ingles True HD 7.1+Subs][ES-EN]",
+    "logo_selection_version": 3
+  },
+  {
     "title": "Minions: El origen de Gru",
     "tmdb_id": 438148,
     "poster": "https://image.tmdb.org/t/p/w780/fzwG3cukayxKpCK0lqS1jkSBqJk.jpg",
