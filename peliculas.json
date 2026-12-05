@@ -1,5 +1,56 @@
 [
   {
+    "title": "Soul",
+    "tmdb_id": 508442,
+    "poster": "https://image.tmdb.org/t/p/w780/xJ7MCAy4oCLerPo3JjnB8lKOhl4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rQaHA74pevnGsxcKGaoZVGWe9TC.jpg",
+    "logo": "https://image.tmdb.org/t/p/w780/goglHaLvgEEF1PUrYziBjOWLPuK.png",
+    "overview": "¿Alguna vez te has preguntado de dónde provienen tu pasión, tus sueños y tus intereses? ¿Qué es lo que te hace ser... tú? Viaja desde las calles de Nueva York a los reinos cósmicos para descubrir las respuestas a las preguntas más importantes de la vida.",
+    "release_date": "2020-12-25",
+    "runtime": 101,
+    "genres": [
+      "Animación",
+      "Drama",
+      "Familia",
+      "Música",
+      "Fantasía"
+    ],
+    "age_rating": "A+",
+    "match_status": "encontrada",
+    "magnet_id": "892668452",
+    "file_path": "Soul 4Kwebrip2160..pctmix.com.mkv",
+    "quality": "4K",
+    "added_at": "2026-12-05T09:50:20+00:00",
+    "source_name": "Soul [4K Webrip][2160p][HDR][AC3 5.1 Castellano-AC3 5.1-Ingles+Subs][ES-EN]",
+    "logo_selection_version": 3
+  },
+  {
+    "title": "Final Fantasy VII: Last Order",
+    "tmdb_id": 13274,
+    "poster": "https://image.tmdb.org/t/p/w780/sJtM6wQOSYaCSOxccOp4aEfifsv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/pDwQIMQPO0PHa8s0Q0NHYMWOZIB.jpg",
+    "logo": "https://image.tmdb.org/t/p/w780/pgChna1DvYlzaZtX4xw9pEmzEDw.png",
+    "overview": "El OVA \"Last Order\" narra los eventos que, ocurren aproximadamente 4 años antes de \"Final Fantasy VII\", cuando dos Soldados de ShinRa, Zack Fair y Cloud Strife, escapan de los laboratorios investigación de la compañía. Al mismo tiempo, los distintos personajes van recordando cómo se relacionan estos eventos con un desastre ocurrido 3 años antes (7 años antes de Final Fantasy VII) en Nibelheim.",
+    "release_date": "2005-09-14",
+    "runtime": 25,
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Animación",
+      "Fantasía",
+      "Ciencia ficción",
+      "Drama"
+    ],
+    "age_rating": "",
+    "match_status": "encontrada",
+    "magnet_id": "892668026",
+    "file_path": "Final Fantasy VII [4K UHDremux][2160p][HDR10][DTS-HD 5.1 Castellano-TrueHD 7.1-Ingles+Subs][ES-EN]/Final Fantasy VII 4Kremux2160.pctmix1.com.mkv",
+    "quality": "4K",
+    "added_at": "2026-12-05T09:49:59+00:00",
+    "source_name": "Final Fantasy VII [4K UHDremux][2160p][HDR10][DTS-HD 5.1 Castellano-TrueHD 7.1-Ingles+Subs][ES-EN]",
+    "logo_selection_version": 3
+  },
+  {
     "title": "Space Jam",
     "tmdb_id": 2300,
     "poster": "https://image.tmdb.org/t/p/w780/i5QYBFIIrh6PngEsCj5fGX7gcI7.jpg",
