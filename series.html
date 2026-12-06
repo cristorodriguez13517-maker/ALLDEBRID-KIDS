@@ -455,6 +455,7 @@ function obtenerEnlaceDirecto(tipo,registro){
             headers:{'Content-Type':'application/json'},
             body:JSON.stringify({
                 tipo,
+                catalogo:'kids',
                 magnet_id:String(registro?.magnet_id||''),
                 file_path:String(registro?.file_path||''),
                 token
