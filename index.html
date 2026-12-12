@@ -2250,6 +2250,8 @@ async function iniciar(){
 
     requestAnimationFrame(()=>{
         requestAnimationFrame(()=>{
+            movieRow.querySelectorAll('.movie.selected').forEach(card=>card.classList.remove('selected'));
+            selectedMovie=null;
             const firstContent=visibleCards().find(card=>card.dataset.type!=='shortcut');
             if(firstContent)renderMovieHeader(firstContent);
         });
