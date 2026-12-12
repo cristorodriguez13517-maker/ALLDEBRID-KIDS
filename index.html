@@ -1876,7 +1876,7 @@ function filterCatalog(){
             card.dataset.tmdbId
         ].join(' '));
 
-        const matches = query.length ? query.every(word => (searchableText || text).includes(word))  : (!searchInput.classList.contains('active') || index < columns());
+        const matches = query.length ? query.every(word => text.includes(word))  : (!searchInput.classList.contains('active') || index < columns());
         card.hidden = !matches;
         if (matches) {
             card.style.removeProperty('display');
