@@ -1817,6 +1817,7 @@ function openSearch(){
     searchInput.classList.add('active');
 
     searchInput.focus();
+    filterCatalog();
 
 }
 
@@ -1828,8 +1829,8 @@ function closeSearch(){
     searchInput.value = '';
 
     filterSeries();
-
     searchInput.classList.remove('active');
+    filterCatalog();
 
     searchInput.blur();
 
@@ -1869,7 +1870,7 @@ function filterCatalog(){
             card.dataset.tmdbId
         ].join(' '));
 
-        const matches = !!query && text.includes(query);
+        const matches = query ? text.includes(query) : !searchInput.classList.contains('active');
         card.hidden = !matches;
         if (matches) {
             card.style.removeProperty('display');
@@ -1948,6 +1949,7 @@ searchInput.addEventListener('input',filterCatalog);
 searchInput.addEventListener('blur', () => {
     if (!searchInput.value.trim()) {
         searchInput.classList.remove('active');
+        filterCatalog();
     }
 });
 
